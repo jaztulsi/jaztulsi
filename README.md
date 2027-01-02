@@ -14,6 +14,17 @@ I organized [Dublin HacX](https://www.dublinhacx.com), a 12-hour hackathon for 1
 
 <img src="assets/section-projects.svg" width="100%" alt="Projects" />
 
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/jaztulsi/dixi"><img src="assets/projects/dixi.jpg" width="100%" alt="Dixi's website, with its marble mascot and the line “The web, hands-free.”"></a></td>
+<td width="50%"><a href="https://github.com/jaztulsi/DublinHacx"><img src="assets/projects/dublin-hacx.jpg" width="100%" alt="The Dublin HacX website: a full moon, a howling wolf and a countdown over a purple night sky"></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/jaztulsi/neural-lanes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/neural-lanes-dark.svg"><img src="assets/projects/neural-lanes-light.svg" width="100%" alt="Neural Lanes: two simulated throws on a bowling lane, one straight and one hooking into a strike"></picture></a></td>
+<td><a href="https://github.com/jaztulsi/web-research-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/web-research-agent-dark.svg"><img src="assets/projects/web-research-agent-light.svg" width="100%" alt="Web Research Agent: a question becomes a plan, parallel agents, a cited report and a link check"></picture></a></td>
+</tr>
+</table>
+
 | Project | What it does | Built with |
 |---|---|---|
 | **[Optimizer Autopsy](https://jaztulsi.github.io/optimizer-autopsy/)** | Finds where a loss spike's lasting damage sits, using bit-identical replays. All five primary pre-registered predictions passed. | PyTorch, ROCm, AMD MI300X |
